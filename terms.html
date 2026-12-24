@@ -7,59 +7,24 @@
     <meta name="robots" content="index, follow">
     <title>Terms of Service | Mayur AI Content Studio</title>
     <style>
-        :root {
-            color-scheme: light;
-            font-family: Arial, Helvetica, sans-serif;
-            color: #252525;
-            background: #f7f8fa;
-        }
-        * { box-sizing: border-box; }
-        body {
-            margin: 0;
-            line-height: 1.7;
-        }
-        header {
-            background: #ffffff;
-            border-bottom: 1px solid #e8e8e8;
-            padding: 22px 20px;
-        }
-        nav, main, footer {
-            max-width: 900px;
-            margin: auto;
-        }
-        nav a, footer a {
-            color: #2457a7;
-            text-decoration: none;
-        }
-        main {
-            background: #ffffff;
-            margin: 32px auto;
-            padding: 38px 42px;
-            border: 1px solid #e8e8e8;
-            border-radius: 10px;
-        }
-        h1, h2 { color: #202b3c; line-height: 1.3; }
-        h1 { margin-top: 0; font-size: 2rem; }
-        h2 {
-            margin-top: 30px;
-            font-size: 1.2rem;
-        }
-        .date, .muted {
-            color: #666666;
-            font-size: 0.94rem;
-        }
-        footer {
-            padding: 10px 20px 30px;
-            color: #666666;
-            font-size: 0.9rem;
-        }
-        @media (max-width: 600px) {
-            main {
-                margin: 16px 12px;
-                padding: 25px 20px;
-            }
-        }
-    </style>
+:root{color-scheme:light;--ink:#293630;--muted:#53645b;--accent:#276456;--paper:#edf2ed;--panel:#fffdf8;--line:#dce5dc;--reader-font:system-ui,-apple-system,"Segoe UI",sans-serif;--reader-size:17px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;padding:24px 16px;background:var(--paper);color:var(--ink);font-family:var(--reader-font);font-size:var(--reader-size);line-height:1.82;-webkit-font-smoothing:antialiased}
+main{width:min(100%,880px);margin:28px auto;padding:clamp(25px,5vw,54px);background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 34px rgba(39,63,49,.07)}
+h1,h2,h3{color:#263b32;line-height:1.3}h1{margin:.35rem 0 1.2rem;font-size:clamp(2rem,5vw,2.8rem);letter-spacing:-.035em}h2{margin:2.1rem 0 .55rem;font-size:clamp(1.18rem,2.5vw,1.38rem)}
+p,li{color:var(--muted)}p{margin:.75rem 0;max-width:75ch}li{margin:.35rem 0}a{color:var(--accent);text-underline-offset:3px}a:hover{color:#174b40}
+.reading-tools{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:10px 14px;margin:0 0 28px;padding:13px 15px;background:#f1f5ef;border:1px solid var(--line);border-radius:12px}
+.reading-tools strong{margin-right:auto;color:#40564a;font-size:.88rem}.reading-tools label{display:flex;align-items:center;gap:7px;color:#40564a;font-size:.84rem;font-weight:650}
+.reading-tools select{max-width:150px;padding:8px 30px 8px 10px;border:1px solid #cbd8cd;border-radius:8px;background:#fff;color:#293630;font:inherit;font-size:.86rem}
+.tag{color:var(--accent);font-size:.78rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
+.status,.meta{margin:1.35rem 0;padding:17px 19px;background:#f1f5ef;border:1px solid var(--line);border-left:4px solid #83a894;border-radius:10px}
+.links{display:flex;gap:12px 22px;flex-wrap:wrap;margin-top:2rem}.links a{font-weight:650}
+header{width:min(100%,880px);margin:0 auto;padding:12px 4px}nav a,footer a{color:var(--accent);font-weight:650}
+footer{width:min(100%,880px);margin:2.4rem auto 0;padding:18px 4px 26px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}footer p{font-size:.9rem}
+.date,.muted{color:var(--muted);font-size:.94rem}
+@media(max-width:600px){body{padding:12px 10px;line-height:1.76}main{margin:12px auto;padding:24px 20px;border-radius:15px}.reading-tools{justify-content:flex-start}.reading-tools strong{flex-basis:100%}.reading-tools label{flex:1 1 130px;justify-content:space-between}.reading-tools select{max-width:145px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
 <header>
@@ -69,6 +34,21 @@
 </header>
 
 <main>
+  <div class="reading-tools" aria-label="Reading preferences">
+  <strong>Reading preferences</strong>
+  <label for="font-choice">Font
+    <select id="font-choice" aria-label="Choose font">
+      <option value="system">System</option><option value="arial">Arial</option>
+      <option value="georgia">Georgia</option><option value="verdana">Verdana</option>
+    </select>
+  </label>
+  <label for="size-choice">Text size
+    <select id="size-choice" aria-label="Choose text size">
+      <option value="normal">Normal</option><option value="large">Large</option>
+      <option value="xlarge">Extra large</option>
+    </select>
+  </label>
+</div>
     <h1>Terms of Service</h1>
     <p class="date">Effective date: 24 December 2026</p>
 
@@ -230,5 +210,25 @@
     <a href="privacy.html">Privacy Policy</a> ·
     <a href="terms.html">Terms of Service</a>
 </footer>
+<script>
+(function(){
+ const fonts={system:'system-ui,-apple-system,"Segoe UI",sans-serif',arial:'Arial,Helvetica,sans-serif',georgia:'Georgia,"Times New Roman",serif',verdana:'Verdana,Geneva,sans-serif'};
+ const sizes={normal:'17px',large:'18.5px',xlarge:'20px'};
+ const f=document.getElementById('font-choice'),s=document.getElementById('size-choice');
+ if(!f||!s)return;
+ function apply(font,size){
+  const ff=fonts[font]?font:'system',ss=sizes[size]?size:'normal';
+  document.documentElement.style.setProperty('--reader-font',fonts[ff]);
+  document.documentElement.style.setProperty('--reader-size',sizes[ss]);
+  f.value=ff;s.value=ss;
+  try{localStorage.setItem('mayur-reading-font',ff);localStorage.setItem('mayur-reading-size',ss)}catch(e){}
+ }
+ let font='system',size='normal';
+ try{font=localStorage.getItem('mayur-reading-font')||font;size=localStorage.getItem('mayur-reading-size')||size}catch(e){}
+ apply(font,size);
+ f.addEventListener('change',()=>apply(f.value,s.value));
+ s.addEventListener('change',()=>apply(f.value,s.value));
+})();
+</script>
 </body>
 </html>
