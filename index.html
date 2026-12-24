@@ -3,39 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mayur AI Content Studio is a personal content-preparation workspace with a Pinterest workflow, human review and owner-controlled publishing.">
+  <meta name="description" content="Mayur AI Content Studio is an independently developed, local-first content preparation workspace with AI-assisted drafting and media tools.">
+  <meta name="robots" content="index, follow">
   <title>Mayur AI Content Studio</title>
   <style>
     :root{color-scheme:light;--ink:#172033;--muted:#586477;--accent:#a32640;--paper:#f6f7fb;--line:#e6e9ef}
-    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}
     main{max-width:900px;margin:7vh auto;padding:clamp(24px,5vw,52px);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 45px #17203310}
     .tag{color:var(--accent);font-size:.78rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
     h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.08;letter-spacing:-.04em;margin:.55rem 0 1rem}
-    h2{margin:2rem 0 .4rem;font-size:1.25rem}p{color:var(--muted);margin:.55rem 0}
-    a{color:var(--accent)}.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:1.5rem}
-    .links a{font-weight:650}footer{border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem;color:var(--muted)}
+    h2{margin:2rem 0 .4rem;font-size:1.25rem}
+    p{color:var(--muted);margin:.55rem 0}
+    a{color:var(--accent)}
+    .links{display:flex;gap:18px;flex-wrap:wrap;margin-top:1.5rem}
+    .links a{font-weight:650}
+    .status{padding:14px 16px;margin-top:1.3rem;background:#f6f7fb;border:1px solid var(--line);border-radius:10px}
+    footer{border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem;color:var(--muted)}
   </style>
 </head>
 <body>
   <main>
-    <div class="tag">Personal software project</div>
+    <div class="tag">Independent personal software project</div>
     <h1>Mayur AI Content Studio</h1>
-    <p>Mayur AI Content Studio is a locally operated content-preparation workspace being developed by Mayur Vaghela. Its initial platform integration is Pinterest, for use with the project owner's own account.</p>
 
-    <h2>What it does</h2>
-    <p>The application is designed to help its owner research and prepare content ideas, create Pin drafts, organize the owner's boards, and review information available through Pinterest's authorized APIs. Features depend on the access and permissions Pinterest makes available to the application.</p>
+    <p>
+      Mayur AI Content Studio is a local-first content-preparation
+      workspace independently developed by Mayur Vaghela. The project
+      is being built initially around Pinterest content workflows for
+      the project owner's own use.
+    </p>
 
-    <h2>Human review and publishing</h2>
-    <p>Content is prepared as a draft for the account owner's review. Publishing is intended to remain under the owner's control and requires the owner's explicit approval. The application is not intended to publish content autonomously without that approval.</p>
+    <div class="status">
+      <strong>Development status:</strong>
+      The local content-preparation features are under development.
+      Pinterest account authorization, Pinterest API data access and
+      publishing are not currently operational.
+    </div>
 
-    <h2>Account access and privacy</h2>
-    <p>Pinterest account access is requested through Pinterest's official authorization process. The application does not ask for or collect a Pinterest password. It is intended for the owner's own account, not for collecting information about other Pinterest users.</p>
+    <h2>Current local capabilities</h2>
+    <p>
+      The application includes tools for preparing and organizing
+      content drafts, managing local board information, working with
+      uploaded media, generating AI-assisted text and creating images
+      with locally installed image-generation models. Feature
+      availability depends on the local installation and configuration.
+    </p>
+
+    <h2>Pinterest integration</h2>
+    <p>
+      Pinterest is the project's intended initial platform integration.
+      Any future account connection or API functionality will depend
+      on Pinterest approval, official authorization, granted
+      permissions and applicable developer requirements. The current
+      project does not retrieve Pinterest account data or publish Pins
+      through the Pinterest API.
+    </p>
+
+    <h2>Human review and approval</h2>
+    <p>
+      Content is prepared for the owner's review. The project is
+      designed around explicit human approval before any future
+      publishing workflow. Automated publishing without the owner's
+      approval is not an intended feature.
+    </p>
+
+    <h2>Privacy and third-party processing</h2>
+    <p>
+      Drafts, board information and media are handled by the local
+      application. AI-assisted writing may send submitted prompts
+      through the configured AI software and provider services.
+      External processing and retention practices may depend on those
+      providers. See the Privacy Policy for further information.
+    </p>
 
     <div class="links">
       <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
       <a href="https://github.com/VAGHELAMAYUR/Ai-agents">Public website repository</a>
     </div>
-    <footer>Project owner: Mayur Vaghela · This project is under development and is not affiliated with or endorsed by Pinterest.</footer>
+
+    <footer>
+      Project owner: Mayur Vaghela · This is an independent project.
+      It is not affiliated with, sponsored by or endorsed by Pinterest.
+    </footer>
   </main>
 </body>
 </html>
